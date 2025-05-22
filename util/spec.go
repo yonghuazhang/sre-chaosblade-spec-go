@@ -21,9 +21,7 @@ import (
 	"io/ioutil"
 	"os"
 
-	"gopkg.in/yaml.v2"
-
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 )
 
 // CreateYamlFile converts the spec.Models to spec file

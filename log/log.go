@@ -3,8 +3,8 @@ package log
 import (
 	"context"
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
 	"github.com/sirupsen/logrus"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 	"runtime"
 )
 
