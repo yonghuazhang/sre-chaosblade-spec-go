@@ -17,6 +17,7 @@
 package util
 
 import (
+	"gopkg.in/yaml.v2"
 	"io"
 	"io/ioutil"
 	"os"
